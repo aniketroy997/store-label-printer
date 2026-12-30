@@ -1,0 +1,6 @@
+# Store data stays off GitHub
+*.xlsx
+*.xls
+*.csv
+*backup*.json
+__pycache__/
