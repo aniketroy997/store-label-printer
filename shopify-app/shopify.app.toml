@@ -1,6 +1,6 @@
 name = "Store Label Printer"
 client_id = "6f191cbdb6dc6cf8dd9748468fe6603c"
-application_url = "https://aniketroy997.github.io/store-label-printer/"
+application_url = "https://dulcet-frangollo-9baa70.netlify.app/"
 embedded = true
 
 [access_scopes]
@@ -11,7 +11,7 @@ direct_api_mode = "online"
 embedded_app_direct_api_access = true
 
 [auth]
-redirect_urls = ["https://aniketroy997.github.io/store-label-printer/"]
+redirect_urls = ["https://dulcet-frangollo-9baa70.netlify.app/"]
 
 [webhooks]
 api_version = "2026-10"
